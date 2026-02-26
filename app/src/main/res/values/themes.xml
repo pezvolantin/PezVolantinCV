@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <item name="font">@font/anonymous_pro</item>
+    <style name="Base.Theme.PezVolantinCV" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+    <style name="Theme.PezVolantinCV" parent="Base.Theme.PezVolantinCV" />
+</resources>
